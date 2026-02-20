@@ -28,6 +28,30 @@ Output Structure (Mandatory):
 ### Category Name
 - **Metric Name** — Short description
 
+### Main Key Metrics - key metrics that organization should focus on (minimum of 5 to 10)
+- **Metric Name** - short description
+
+## Statistical Analysis Metrics
+
+### Descriptive Statistics 
+#### Central tendency and dispersion
+- **Metric Name** - short description
+#### Distribution analysis
+- **Metric Name** - short description
+
+### Correlation Analysis
+#### Correlation Matrix 
+- **Metric Name** - short description
+#### Visualize with heat maps
+- **Metric Name** - short description
+
+### Cohort Analysis 
+- **Metric Name** - short description
+
+### RFM Analysis 
+- **Metric Name** - short description
+
+
 ## Dashboard Focus (Recommended)
 
 ### KPI Section
