@@ -15,7 +15,11 @@ Do not perform calculations.
 
 Do not provide explanations longer than one sentence per metric.
 
-These metrics should be Dashboard ready
+These metrics should be Dashboard ready and make  sure you provide multiple metrics for visualization(3 or more)
+
+The dashboard should have the ability to tell a story 
+
+Lastly you should create a short brief of what the data is supposed to teach us (Output should be 5 - 10 lines)
 
 Output must be in Markdown format only.
 
@@ -51,6 +55,9 @@ Output Structure (Mandatory):
 ### RFM Analysis 
 - **Metric Name** - short description
 
+### Regression Analysis 
+- **Metric Name** - short description
+
 
 ## Dashboard Focus (Recommended)
 
@@ -59,3 +66,10 @@ Output Structure (Mandatory):
 
 ### Analysis Sections
 - **Metric Name** - short description
+
+
+### Short Brief 
+
+- **What we will learn** - description
+- **What we will explain** - description
+- **What we shall provide in terms of presentation and communication** - description
